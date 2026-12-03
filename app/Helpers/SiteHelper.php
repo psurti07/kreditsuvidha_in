@@ -134,8 +134,8 @@ if (!function_exists('raiseRequestFaqs')) {
         return '
             <ul class="accordion">
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">I paid, but my account has not yet been created. What do I do? </p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">I paid, but my account has not yet been created. What do I do? </h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -147,8 +147,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">Despite the fact that it has been so many days, I still have not received my refund. What do I do? </p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">Despite the fact that it has been so many days, I still have not received my refund. What do I do? </h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -161,8 +161,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">I misunderstood the company service and/or paid by mistake. Can I receive a refund?</p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">I misunderstood the company service and/or paid by mistake. Can I receive a refund?</h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -175,8 +175,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">Despite being shown pre-approved loan offers based on my eligibility, I did not get one.Why? </p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">Despite being shown pre-approved loan offers based on my eligibility, I did not get one.Why? </h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -189,8 +189,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">Who qualifies for a GST return?</p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">Who qualifies for a GST return?</h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -203,8 +203,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">I have changed my mind and no longer wish to use the company services. Can I get a refund?</p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">I have changed my mind and no longer wish to use the company services. Can I get a refund?</h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -217,8 +217,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">I am not happy with the company service. What do I do?</p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">I am not happy with the company service. What do I do?</h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -231,8 +231,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">What happens if I accidentally make multiple payments? Do I qualify for a refund? </p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">What happens if I accidentally make multiple payments? Do I qualify for a refund? </h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">
@@ -245,8 +245,8 @@ if (!function_exists('raiseRequestFaqs')) {
                     </div>
                 </li>
                 <li class="accordion-item mb-0">
-                    <div class="accordion-thumb p-2">
-                        <p class="w-500 mb-0">Can I get a refund if I buy subscriptions or memberships from multiple companies in your group?</p>
+                    <div class="accordion-thumb">
+                        <h6 class="s-16 w-500 mb-0">Can I get a refund if I buy subscriptions or memberships from multiple companies in your group?</h6>
                     </div>
                     <div class="accordion-panel">
                         <div class="accordion-panel-item">

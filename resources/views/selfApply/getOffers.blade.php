@@ -59,7 +59,7 @@
                                     </div>
 
                                     <div class="progress-step">
-                                        <span>Self Apply</span>
+                                        <span>Hire agent</span>
                                     </div>
 
                                     <div class="progress-step">
@@ -75,14 +75,14 @@
                             </div>
                             <div class="text-center pt-0 pb-30">
                                 <h4 class="fw-bolder s-25 mb-0 color--white">Hire your loan agent</h4>
-                                <p class="mb-0 s-14 color--grey">A dedicated expert to guide your application</p>
+                                <p class="mb-0 s-14 color--white">A dedicated expert to guide your application</p>
                             </div>
                         </div>
 
                         <div class="integrations-1-wrapper p-3">
                             <div class="row">
                                 <div class="col-lg-12 col-12">
-                                    <div class="border border-success p-3 bg--green-100 r-10 mb-20">
+                                    <div class="border p-3 bg--blue-400 r-10 mb-20">
                                         <p class="s-14 my-0">Pre-approved offers are ready. Hire a loan agent to unlock full details of every lender.</p>
                                     </div>
                                 </div>

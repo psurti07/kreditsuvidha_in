@@ -43,7 +43,7 @@
 
             <div class="col-md-6 col-lg-6 align-items-center m-auto self-apply-form">
                 <div id="hero-8-form" class="r-16 p-0 details-form card-right bg-white">
-               <div class="bg--blue-500 details-form-wrap p-3">
+               <div class="details-form-wrap p-3">
                         <div class="loan-progress-section">
                             <div class="loan-progress-header">
                                 <span class="progress-step-count">STEP 2 OF 6</span>
@@ -126,7 +126,7 @@
 
                             <div class="col-md-12 mt-4 mb-2">
                                 <label for="form_mobile"
-                                    class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Enter Monthly Income</label>
+                                    class="position-static p-0 w-500 color--black s-14 mb-2">Enter Monthly Income</label>
                                 <div class="input-group">
                                     <!-- <div class="input-group-prepend">
                                         <span class="input-group-text" id="basic-addon1">&#8377;</span>
@@ -141,7 +141,7 @@
 
                             <div class="col-md-12 mb-2">
                                 <label for="form_mobile"
-                                    class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Enter Current Emi (If Any)</label>
+                                    class="position-static p-0 w-500 color--black s-14 mb-2">Enter Current Emi (If Any)</label>
                                 <div class="input-group">
                                     <!-- <div class="input-group-prepend">
                                         <span class="input-group-text" id="basic-addon1">&#8377;</span>
@@ -153,7 +153,7 @@
                                 </div>
                             </div>
                             <div class="col-md-12 form-btn">
-                                <button type="submit" class="btn btn--theme hover--tra-black submit processNowBtn"
+                                <button type="submit" class="btn btn--theme hover--tra-black submit processNowBtn r-100"
                                     id="processNowBtn"
                                     onclick="_tfa.push({notify: 'event', name: 'hire_lead', id: 1776413})">Process
                                     Now <span class="fbox-ico ico-10"> <span class="flaticon-right-arrow  ico-20 ms-1"></span></span></button>

@@ -9,42 +9,42 @@
     <div class="container">
         <div class="row">
             <div class="col-md-7 col-lg-7 col-12 m-auto">
-                <div class="bg--blue-500 r-18">
+                <div class="bg-linear-gredient r-18">
                     <div class="card-body p-4">
                         <div class="mb-20 text-center">
                             <i class="far fa-check-circle display-2 color--green-300"></i>
                         </div>
                         <div class="text-center mb-20">
                             <h4 class="fw-bolder text-white mb-15">Congratulations!!! <br> Payment Successful</h4>
-                            <p class="color--grey">Your payment has been successfully processed.
+                            <p class="color--white">Your payment has been successfully processed.
                                 You can now access your approved offers.</p>
 
                         </div>
                         <div class="text-center mb-20">
                             <div class="row gy-2 gx-2">
                                 <div class="col-lg-4 col-md-4 col-12">
-                                    <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Customer Portal</p>
-                                        <p class="color--grey fa-sm">Login to track your application</p>
+                                        <p class="color--white fa-sm">Login to track your application</p>
                                     </div>
                                 </div>
                                 <div class="col-lg-4 col-md-4 col-12">
-                                    <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Agent call</p>
-                                        <p class="color--grey fa-sm">Within 24 hours</p>
+                                        <p class="color--white fa-sm">Within 24 hours</p>
                                     </div>
                                 </div>
                                 <div class="col-lg-4 col-md-4 col-12">
-                                    <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Documents</p>
-                                        <p class="color--grey fa-sm">Upload them online</p>
+                                        <p class="color--white fa-sm">Upload them online</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         <div class="text-center">
                             <a href="{{ route('customer.authenticate2') }}"
-                                class="btn btn-xs r-100 btn--theme hover--tra-black px-3 py-3">Access Pre-Approved
+                                class="btn btn-white btn-sm r-100">Access Pre-Approved
                                 Offers!</a>
                         </div>
                         <div class="mt-3 text-center"> <a class="color--white">Start

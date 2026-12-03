@@ -6,7 +6,7 @@
 @endpush
 @section('content')
 <section class="page-hero-section">
-    <div class="page-hero-section-overlay  bg--blue-500 bg--scroll">
+    <div class="page-hero-section-overlay  bg--blue-400 bg--scroll">
         <div class="container">
             <div class="row align-items-center">
                 <!-- <div class="col-md-12 text-center">
@@ -20,43 +20,45 @@
                 <div class="col-md-6 col-lg-6 mb-lg-0 mb-3 mt-md-0 mt-3">
 
                     <div class="me-md-4 me-0">
-                        <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
-                            <div class="cbox-1-ico rounded-pill d-flex color--green-500 s-10">
-                                <i class="fas fa-shield-alt me-2 fa-xs color--green-500 lh-lg"></i><span>Legal
+                     <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap">
+                            <div class="cbox-1-ico rounded-pill d-flex color--blue-500 s-10">
+                                <i class="fas fa-shield-alt me-3 fa-xs color--blue-500 lh-lg"></i><span>Legal
                             </div>
                         </div>
-                        <h2 class="s-45 w-700 color--white">Frequently <span class="color--green-500">Asked Questions</span> </h2>
+                        <h2 class="s-45 w-700">Frequently <span class="color--blue-500">Asked Questions</span> </h2>
 
 
                         <p class="s-16 color--grey mb-20">How Kreditsuvidha collects, uses, shares and protects your personal information — written in plain language so you always know where you stand.</p>
                         <div class="column-right content-section-main mb-4 gx-5">
 
-                            <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
+                            <div class="cbox-1 ico-10 mb-3 bg--blue-500 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
                                 <div class="d-flex">
-                                    <span class="flaticon-check end-0 color--green-500"> </span>
+                                    <span class="flaticon-check end-0 color--white"> </span>
                                     <div class="cbox-1-txt ms-2 text-start">
-                                        <p class="my-0 color--grey fa-xs lh-lg">About 6 min read</p>
+                                        <p class="my-0 color--white fa-xs lh-lg">About 6 min read</p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
+                            <div class="cbox-1 ico-10 mb-3 bg--blue-500 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
                                 <div class="d-flex">
-                                    <span class="flaticon-check end-0 color--green-500"> </span>
+                                    <span class="flaticon-check end-0 color--white"> </span>
                                     <div class="cbox-1-txt ms-2 text-start">
-                                        <p class="my-0 color--grey fa-xs lh-lg">14 sections</p>
+                                        <p class="my-0 color--white fa-xs lh-lg">14 sections</p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
+                            <div class="cbox-1 ico-10 mb-3 bg--blue-500 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
                                 <div class="d-flex">
-                                    <span class="flaticon-check end-0 color--green-500"> </span>
+                                    <span class="flaticon-check end-0 color--white"> </span>
                                     <div class="cbox-1-txt ms-2 text-start">
-                                        <p class="my-0 color--grey fa-xs lh-lg">Applies to all users</p>
+                                        <p class="my-0 color--white fa-xs lh-lg">Applies to all users</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    
+                  
                 </div>
                 <div class="col-md-6 col-lg-6 col-12">
                     <div class="hero-7-img d-flex justify-content-center align-items-start">
@@ -69,7 +71,7 @@
     </div>
 </section>
 
-<section id="faqs-3" class="py-40 faqs-section">
+<section id="faqs-3" class="py-80 faqs-section">
     <div class="container">
         <div class="faqs-3-questions">
             <div class="row justify-content-center">

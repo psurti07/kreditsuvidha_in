@@ -9,7 +9,7 @@
         </div>
         <!-- NAVIGATION MENU -->
         <div class="wsmainfull menu clearfix pt-0">
-            <div class="wsmainwp clearfix">
+            <div class="wsmainwp wsmainwp-custom clearfix">
                 <!-- HEADER BLACK LOGO -->
                 <div class="desktoplogo">
                     <a href="javascript:;" class="logo-black">
@@ -19,7 +19,7 @@
                 <!-- HEADER WHITE LOGO -->
                 <div class="desktoplogo">
                     <a href="javascript:;" class="logo-white">
-                        <img src="{{ asset('front/images/logo/logo-w.png') }}" alt="{{ env('APP_NAME') }}"/>
+                        <img src="{{ asset('front/images/logo/logo.png') }}" alt="{{ env('APP_NAME') }}"/>
                     </a>
                 </div>
                 <!-- MAIN MENU -->

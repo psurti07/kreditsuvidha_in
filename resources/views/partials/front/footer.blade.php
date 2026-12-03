@@ -1,4 +1,4 @@
-<footer id="footer-3" class="pt-70 footer">
+<footer id="footer-3" class="pt-70 footer bg-white border-top">
     <div class="container">
         <!-- FOOTER CONTENT -->
         <div class="row pt-0">
@@ -106,7 +106,7 @@
             <!-- END FOOTER LINKS -->
         </div>
         <!-- END FOOTER CONTENT -->
-        <hr class="text-light"/>
+   
         <!-- BOTTOM FOOTER -->
         <div class="bottom-footer text-center border-top">
             <div class="row">

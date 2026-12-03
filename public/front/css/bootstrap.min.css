@@ -2421,7 +2421,9 @@ progress {
     -moz-appearance: none;
     appearance: none;
     border-radius: var(--bs-border-radius);
-    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    height: 43px !important;
+    min-height: 43px !important;
 }
 
 @media (prefers-reduced-motion:reduce) {

@@ -9,58 +9,56 @@
     <div class="container">
         <div class="row">
             <div class="col-md-7 col-lg-7 col-12 m-auto">
-                <div class="bg--blue-500 r-18">
-                          <div class="card-body p-4">
-                                  <div class="mb-20 text-center">
-                                <i class="far fa-times-circle text-danger display-2"></i>
-                            </div>
+                <div class="bg-linear-gredient r-18">
+                    <div class="card-body p-4">
+                        <div class="mb-20 text-center">
+                            <i class="far fa-times-circle text-white display-2"></i>
+                        </div>
                         <div class="text-center mb-20">
-                            <h4 class="fw-bolder text-danger mb-15">Payment Unsuccessful </h4>
-                         
-                            <p class="color--grey">Your Subscription Plan Payment Was not Successful. </p>
+                            <h4 class="fw-bolder text-white mb-15">Payment Unsuccessful </h4>
+
+                            <p class="color--white">Your Subscription Plan Payment Was not Successful. </p>
                         </div>
 
-                   
-
                         <div class="text-center mb-20">
-                            <p class="color--grey">Common Reasons for Payment Failure:</p>
+                            <p class="color--white">Common Reasons for Payment Failure:</p>
 
                             <div class="row gy-2 gx-2">
                                 <div class="col-lg-4 col-md-4 col-12">
-                                      <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Card Issue</p>
-                                        <p class="mt-0 color--grey">Insufficient balance or card limit exceeded.</p>
+                                        <p class="mt-0 color--white">Insufficient balance or card limit exceeded.</p>
                                     </div>
                                 </div>
 
                                 <div class="col-lg-4 col-md-4 col-12">
-                         <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Network</p>
-                                        <p class="mt-0 color--grey">Connection timeout or bank service issue.</p>
+                                        <p class="mt-0 color--white">Connection timeout or bank service issue.</p>
                                     </div>
                                 </div>
 
                                 <div class="col-lg-4 col-md-4 col-12">
-                                 <div class="rounded-3 p-2 bg--blue-300 border border-secondary h-100">
+                                    <div class="rounded-3 p-2 bg-content border border-secondary h-100">
                                         <p class="fw-bold mb-2 text-white">Cancelled</p>
-                                        <p class="mt-0 color--grey">Transaction was cancelled by user.</p>
+                                        <p class="mt-0 color--white">Transaction was cancelled by user.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <p class="mt-20 mb-0 small text-danger">Don't worry! No amount has been deducted from
+                            <p class="mt-20 mb-0 small text-white">Don't worry! No amount has been deducted from
                                 your account.</p>
                         </div>
 
-                 
+
 
                         <div class="text-center">
                             <a href="{{ route('loan.agent.offer2') }}"
-                                class="btn btn-xs r-100 btn--theme hover--tra-black px-3 py-3">Try another payment
+                                class="btn btn-white btn-sm">Try another payment
                                 method</a>
 
-                            <p class="text-center mt-20 color--grey">If you've any queries/ issues, kindly raise a request here:
-                                <a href="{{ route('front.raise.request') }}" class="text-success">Click Here</a>
+                            <p class="text-center mt-20 color--white">If you've any queries/ issues, kindly raise a request here:
+                                <a href="{{ route('front.raise.request') }}" class="text-white">Click Here</a>
                             </p>
                         </div>
 

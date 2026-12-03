@@ -22,7 +22,7 @@
                          <!-- HEADER WHITE LOGO -->
                          <div class="desktoplogo">
                              <a href="{{ route('front.home') }}" class="logo-white">
-                                 <img src="{{ asset('front/images/logo/logo-w.png') }}"
+                                 <img src="{{ asset('front/images/logo/logo.png') }}"
                                      alt="{{ config('constant.APP_NAME') }}" width="175" />
                              </a>
                          </div>
@@ -31,11 +31,9 @@
                      <div>
                          <nav class="wsmenu header-top clearfix">
                              <ul class="wsmenu-list nav-theme">
+                              
                                  <li class="nl-simple" aria-haspopup="true">
-                                     <a href="{{ route('front.home') }}" class="h-link active">Home</a>
-                                 </li>
-                                 <li class="nl-simple" aria-haspopup="true">
-                                     <a href="{{ route('front.home') }}#about" class="h-link">About</a>
+                                     <a href="{{ route('front.home') }}#about" class="h-link">About Us</a>
                                  </li>
                                  <li class="nl-simple" aria-haspopup="true">
                                      <a href="{{ route('front.home') }}#features-2" class="h-link">Why Choose Us</a>
@@ -52,12 +50,15 @@
                                  <li class="nl-simple" aria-haspopup="true">
                                      <a href="{{ route('customer.login') }}" class="h-link">Login</a>
                                  </li>
-                                 <li class="nl-simple d-lg-none d-block mt-2" aria-haspopup="true">
-                                     <a href="{{ route('self.apply.main') }}" class="custom-btn mb-md-0 mb-10"> <span
-                                             class="custom-btn-text text-black">Self Apply</span>
-                                         <span class="custom-btn-icon">
-                                             <i class="fas fa-arrow-up"></i>
-                                         </span></a>
+                                 <li class="nl-simple d-lg-none d-block mt-2 px-lg-0 px-3" aria-haspopup="true">
+                                     <a href="{{ route('self.apply.main') }}" class="btn btn-white btn-sm"> <span
+                                           >Self Apply</span>
+                                        </a>
+                                 </li>
+                                   <li class="nl-simple d-lg-none d-block mt-2 px-lg-0 px-3" aria-haspopup="true">
+                                     <a href="{{ route('loan.agent.main') }}" class="btn r-04 btn--theme hover--tra-black last-link"> <span
+                                           >Hire Agent</span>
+                                        </a>
                                  </li>
                              </ul>
                          </nav>
@@ -66,11 +67,14 @@
                          <nav class="wsmenu ">
                              <ul class="d-flex align-items-center">
                                  <li class="nl-simple me-2  d-lg-block d-none" aria-haspopup="true">
-                                     <a href="{{ route('self.apply.main') }}" class="custom-btn custom-btn-wrap"> <span
-                                             class="custom-btn-text text-black  d-lg-block d-none">Self Apply</span>
-                                         <span class="custom-btn-icon">
-                                             <i class="fas fa-arrow-up"></i>
-                                         </span></a>
+                                        <a href="{{ route('self.apply.main') }}" class="btn btn-white btn-sm"> <span
+                                           >Self Apply</span>
+                                        </a>
+                                 </li>
+                                   <li class="nl-simple me-2  d-lg-block d-none" aria-haspopup="true">
+                                      <a href="{{ route('loan.agent.main') }}" class="btn r-04 btn--theme hover--tra-black last-link"> <span
+                                           >Hire Agent</span>
+                                        </a>
                                  </li>
                              </ul>
                          </nav>

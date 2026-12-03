@@ -25,7 +25,7 @@
             <div class="col-md-6 col-lg-6 col-12 m-auto">
                 <div id="hero-8-form" class="r-16 p-0 details-form card-right bg-white">
                     <form action="{{ route('loan.agent.personal.details.store') }}" id="personalDetailForm"
-                        class="contact-form save-form-4" novalidate="novalidate" method="post" accept-charset="utf-8">
+                        class="contact-form save-form-4 contact-form-right" novalidate="novalidate" method="post" accept-charset="utf-8">
 
                     <div class="bg--blue-500 details-form-wrap p-3">
                             <div class="loan-progress-section">
@@ -71,7 +71,7 @@
                             </div>
                             <div class="text-center pt-0 pb-30">
                                 <h4 class="fw-bolder s-25 mb-0 color--white">Profile details</h4>
-                                <p class="mb-0 s-14 color--grey">Review your profile to unlock pre-approved offers</p>
+                                <p class="mb-0 s-14 color--white">Review your profile to unlock pre-approved offers</p>
                             </div>
                         </div>
 
@@ -79,7 +79,7 @@
                         <div class="row p-3">
                             <div class="col-md-12">
                                 <div class="form-check ps-0">
-                                    <label class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Type of loan</label>
+                                    <label class="position-static p-0 w-500 color--black s-14 mb-2">Type of loan</label>
                                     <div class="row gx-2">
                                         <div class="col-md-6 col-lg-6 col-sm-6 mb-2">
                                             <fieldset class="picker1">
@@ -108,7 +108,7 @@
                             </div>
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
-                                    <label for="firstname" class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">First Name *</label>
+                                    <label for="firstname" class="position-static p-0 w-500 color--black s-14 mb-2">First Name *</label>
                                     <input id="firstname" name="firstname" type="text"
                                         class="form-control name mb-0 border r-09 pt-0 pb-0" placeholder=""
                                         value="{{ old('firstname') }}">
@@ -118,7 +118,7 @@
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
                                     <label for="lastname"
-                                        class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Last
+                                        class="position-static p-0 w-500 color--black s-14 mb-2">Last
                                         Name *</label>
                                     <input id="lastname" name="lastname" type="text" class="form-control name mb-0 border r-09 pt-0 pb-0"
                                         placeholder="" value="{{ old('lastname') }}">
@@ -129,7 +129,7 @@
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
                                     <label for="email"
-                                        class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Email
+                                        class="position-static p-0 w-500 color--black s-14 mb-2">Email
                                         *</label>
                                     <input id="email" name="email" type="email" class="form-control name mb-0 border r-09 pt-0 pb-0"
                                         placeholder="" value="{{ old('email') }}">
@@ -140,7 +140,7 @@
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
                                     <label for="pincode"
-                                        class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">Pincode
+                                        class="position-static p-0 w-500 color--black s-14 mb-2">Pincode
                                         *</label>
                                     <input id="pincode" name="pincode" type="text"
                                         class="form-control name numeric-input mb-0 border r-09 pt-0 pb-0" placeholder=""
@@ -156,7 +156,7 @@
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
                                     <label for="city"
-                                        class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">City
+                                        class="position-static p-0 w-500 color--black s-14 mb-2">City
                                         *</label>
                                     <input id="city" name="city" type="text" class="form-control mb-0 border r-09 pt-0 pb-0"
                                         placeholder="" value="{{ old('city') }}">
@@ -167,7 +167,7 @@
                             <div class="col-md-6 col-sm-12 mb-2">
                                 <div class="form-group form-floating">
                                     <label for="state"
-                                        class="position-static p-0 s-14 mb-2 color--blue-500 text-start d-block w-600">State
+                                        class="position-static p-0 w-500 color--black s-14 mb-2">State
                                         *</label>
                                     <!--<input id="state" name="state" type="text" class="form-control mb-0" placeholder="" value="{{ old('state') }}">-->
                                     <select id="state" name="state" class="form-control mb-0 border r-09 pt-0 pb-0"

@@ -67,7 +67,7 @@
                                 </div>
 
                                 <div class="progress-step active">
-                                    <span>Self Apply</span>
+                                    <span>Self apply</span>
                                 </div>
 
                                 <div class="progress-step">
@@ -83,7 +83,7 @@
                         </div>
                         <div class="text-center pt-0 pb-30">
                             <h4 class="fw-bolder s-25 mb-0 color--white">Self Apply</h4>
-                            <p class="mb-0 s-14 color--grey">A dedicated expert to guide your application</p>
+                            <p class="mb-0 s-14 color--white">A dedicated expert to guide your application</p>
                         </div>
                     </div>
                     <!-- <h5 class="fw-bolder s-16">Premium Subscription Offer</h5>
@@ -95,7 +95,7 @@
                         <input type="hidden" class="form-control" name="order_amount" id="order_amount" value="">
                         <div class="row gx-3 gy-3">
                             <div class="col-lg-12 col-12">
-                                <div class="border border-success p-3 bg--green-100 r-10 mb-0">
+                                <div class="border p-3 bg--blue-400 r-10 mb-0">
                                     <div class="d-flex align-items-center">
                                         <div>
                                             <i class="fas fa-headphones me-2"></i>
@@ -114,7 +114,7 @@
                                     <input name="plan" value="2" class="radio d-none" type="radio" checked
                                         data-plan="Loan-Agent">
                                     <div class="plan-details-wrap p-3 r-18 border">
-                                        <h5 class="fw-bolder s-16 color--blue-500 mb-0 mt-sm-0 mt-5">SELF APPLY FEES</h5>
+                                        <h5 class="fw-bolder s-16 color--black mb-0 mt-sm-0 mt-5">SELF APPLY FEES</h5>
                                         <p>Guided application · Personal & Business loans</p>
 
                                         <!-- <div class="corner-ribbon"
@@ -122,7 +122,7 @@
                                         </div>  -->
 
                                         <p
-                                            class="mb-0 text-center fa-xs w-500 bg--purple-500 px-2 py-0 mt-0 text-white ribbon-top rounded-pill">
+                                            class="mb-0 text-center fa-xs w-500 bg--blue-200 px-2 py-0 mt-0 text-white ribbon-top rounded-pill">
                                             MOST POPULAR
                                         </p>
                                         <div class="price my-2">
@@ -249,7 +249,7 @@
 
                                         <ul class="d-flex gap-2 mt-20 mb-0 flex-wrap">
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm">
 
                                                         Personal loan
@@ -257,14 +257,14 @@
                                                 </div>
                                             </li>
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm">
                                                         Business loan
                                                     </div>
                                                 </div>
                                             </li>
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm">
 
                                                         Collateral-free options
@@ -272,7 +272,7 @@
                                                 </div>
                                             </li>
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm ">
 
                                                         Eligibility check
@@ -280,7 +280,7 @@
                                                 </div>
                                             </li>
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm">
 
                                                         Flexible tenure
@@ -289,7 +289,7 @@
                                             </li>
 
                                             <li>
-                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600">
+                                                <div class="cbox-1 ico-10 mb-md-0 mb-2 title-text-top d-inline-block rounded-pill py-1 px-3 bg-white w-600 border">
                                                     <div class="cbox-1-ico rounded-pill fa-sm">
 
                                                         NBFC partners
@@ -353,8 +353,8 @@
                                     </div>
 
                                     <div class="col-lg-12 col-12">
-                                        <div class="border border-success p-3 bg--green-100 r-10 mb-0">
-                                            <h6 class="w-600 s-14 mb-2">Our promise to you</h6>
+                                        <div class="border p-3 bg--blue-400 r-10 mb-0">
+                                            <h6 class="w-700 s-14 mb-2">Our promise to you</h6>
                                             <div class="cbox-1 ico-15 ml-0 mb-1">
                                                 <div class="ico-wrap">
                                                     <div class="cbox-1-ico">

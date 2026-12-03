@@ -9,7 +9,7 @@
 </style>
 @endpush
 @section('content')
-<section id="hero-7" class="hero-section bg--scroll bg--blue-500">
+<section id="hero-7" class="hero-section bg--scroll bg--blue-400">
     <div class="container">
         <div class="row d-flex align-items-center justify-content-center">
             <div class="col-md-12 col-lg-6 order-2 order-md-2 order-lg-1 m-auto">
@@ -117,7 +117,7 @@
                     <div class="section-title mb-40">
                         <h2 class="s-28 w-700 mb-5">Going Strong With  Stronger
                                 Recommendations!</h2>
-                        <p class="s-16 color--blue-500 mt-0">Our guidance will drive you towards the best NBFC personalized
+                        <p class="s-16 color--grey mt-0">Our guidance will drive you towards the best NBFC personalized
                             offers.</p>
                     </div>
                 </div>
@@ -147,7 +147,7 @@
             <div class="col-md-12 col-lg-12">
                 <div class="section-title text-center mb-40">
                     <h2 class="s-28 w-700 mb-5">Our Happy Customer</h2>
-                    <p class="s-16 color--blue-500 mt-0">We Give Many Reasons For Our Customers To Shower Praises On Us!</p>
+                    <p class="s-16 color--grey mt-0">We Give Many Reasons For Our Customers To Shower Praises On Us!</p>
                 </div>
             </div>
         </div>

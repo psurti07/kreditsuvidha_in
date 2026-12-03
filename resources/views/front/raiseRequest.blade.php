@@ -15,7 +15,7 @@
 @endpush
 @section('content')
 <section class="page-hero-section">
-    <div class="page-hero-section-overlay bg--blue-500 bg--scroll">
+    <div class="page-hero-section-overlay bg--blue-400 bg--scroll">
         <div class="container">
             <div class="row align-items-center">
                 <!-- <div class="col-md-12 text-center">
@@ -30,12 +30,12 @@
                      <div class="col-md-6 col-lg-6 mb-lg-0 mb-3 mt-md-0 mt-3">
 
                     <div class="me-md-4 me-0">
-                        <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block rounded-pill py-1 px-2 title-top-wrap">
-                            <div class="cbox-1-ico rounded-pill d-flex color--green-500 s-10">
-                                <i class="fas fa-shield-alt me-2 fa-xs color--green-500 lh-lg"></i><span>Legal
+                           <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap">
+                            <div class="cbox-1-ico rounded-pill d-flex color--blue-500 s-10 bg-transparent">
+                                <i class="fas fa-shield-alt me-3 fa-xs color--blue-500 lh-lg"></i><span>Legal
                             </div>
                         </div>
-                        <h2 class="s-45 w-700 color--white">Raise a <span class="color--green-500">Request</span> </h2>
+                        <h2 class="s-45 w-700">Raise a <span class="color--blue-500">Request</span> </h2>
 
 
                         <p class="s-16 color--grey mb-20">How Kreditsuvidha collects, uses, shares and protects your personal information — written in plain language so you always know where you stand.</p>
@@ -78,7 +78,7 @@
     </div>
 </section>
 
-<section id="features-4" class="py-40 features-section division">
+<section id="features-4" class="py-80 features-section division bg-white">
     <div class="container">
         <div class="row justify-content-center">
             
@@ -195,7 +195,8 @@
                                         @component('components.ajax-error',['field'=>'message'])@endcomponent
                                     </div>
                                     <div class="col-lg-12 form-btn text-right">
-                                        <button type="submit" class="apply-btn s-15 btn-sm btn btn--theme hover--theme submit">Submit Request</button>
+                                        <button type="submit" class="
+                                        btn r-04 btn--theme hover--tra-black last-link submit">Submit Request</button>
                                     </div>
                                 </div>
                             </form>
@@ -207,6 +208,7 @@
             <div class="col-md-6 col-lg-6 col-sm-12 mt-lg-0 mt-35">
                 <div class="faqs-section">
                     <div class="faqs-3-questions">
+                        <h4 class="mb-20 text-center">Common FAQs </h4>
                         <div class="accordion-wrapper">
                             {!! raiseRequestFaqs() !!}
                         </div>

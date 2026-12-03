@@ -1,6 +1,6 @@
-<footer id="footer-3" class="footer bg--blue-500">
+<footer id="footer-3" class="footer bg--blue-500 bottom-footer">
     <div class="container">
-        <div class="bottom-footer text-center">
+        <div class="bottom-footer text-center p-0">
             <div class="row">
                 <div class="col-12 text-center">
                     <div class="footer-copyright">

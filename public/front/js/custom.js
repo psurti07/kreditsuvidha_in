@@ -495,7 +495,7 @@ class Slider {
         }
 
         let percentage =  (this.rangeElement.value - this.options.min) / (this.options.max - this.options.min) * 100
-        return 'background: linear-gradient(to right, #27C58D, #27C58D ' + percentage + '%, #CFE9DE ' + percentage + '%, #dee2de 100%)'
+        return 'background: linear-gradient(to right, #2B46DD, #2B46DD ' + percentage + '%, #eeefee ' + percentage + '%, #eeefee 100%)'
     }
 
     updateSlider (newValue) {

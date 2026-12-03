@@ -1586,9 +1586,7 @@
     border-width: 2px;
     padding: 5px 32px 4px 20px;
     margin: 1px 0 2px 0;
-    -webkit-border-radius: 0;
-    -moz-border-radius: 0;
-    border-radius: 0;
+    border-radius: 12px;
   }
 
   .wsmenu > .wsmenu-list > li a.btn.reg-btn { line-height: 44px; padding: 5px 22px; }
@@ -1722,7 +1720,7 @@
   .hero-6-txt p.p-lg { margin-bottom: 18px; }
 
   /* HERO-7 */
-  #hero-7 { padding-top: 100px; padding-bottom: 120px; }
+  #hero-7 { padding-top: 100px; padding-bottom: 60px; }
   .hero-7-txt p.p-lg { margin-bottom: 15px; }
   #hero-7 .quick-form { margin-right: 2%; }
   .hero-7-img { padding-left: 5px; }
@@ -1732,7 +1730,7 @@
   .hero-8-txt { margin-top: -30px; }
   .hero-8-txt p, .hero-8-txt .hero-digits { padding-right: 0; }
 
-  #hero-8-form { padding: 26px 25px; margin: 25px 0 0 0; border-radius: 10px; }
+  #hero-8-form { padding: 26px 25px; margin: 25px 0 0 0; border-radius: 30px; }
   #hero-8-form h4, #hero-10-form p { margin-bottom: 15px; }
   #hero-8-form p.p-sm { padding: 0!important; }
 
@@ -2498,7 +2496,7 @@
   .more-questions-txt p { font-size: 1.125rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-2 .newsletter-overlay { text-align: center; padding: 40px 18% 30px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-2 .newsletter-overlay { text-align: center; padding:0;}
   #newsletter-3 { margin-top: 20px; margin-bottom: 20px; }
   #newsletter-4 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
 
@@ -3841,7 +3839,7 @@
   .hero-8-txt .hero-logo { display: none; }
   .hero-8-txt .hero-digits { padding: 0 10%; }
 
-  #hero-8-form { padding: 40px 30px; margin: 0px 5% 0; border-radius: 10px; }
+  #hero-8-form { padding: 40px 30px; margin:0; border-radius: 30px; }
   #hero-8-form h4 { margin-bottom: 15px; }
   #hero-8-form p { padding: 0 3%; margin-bottom: 20px; }
   #hero-8-form p.p-sm { padding: 0 5%!important; }
@@ -4363,7 +4361,7 @@
   .more-questions-txt p { font-size: 1.125rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 0px; padding-bottom: 0px; }
   #newsletter-2 .newsletter-overlay { padding: 50px 3% 40px; }
   #newsletter-3, #newsletter-4 .newsletter-overlay { padding-top: 55px; padding-bottom: 60px; }
 
@@ -4818,7 +4816,7 @@
   .hero-8-txt .hero-logo { display: none; }
   .hero-8-txt .hero-digits { padding: 0 3%; }
 
-  #hero-8-form { padding: 30px 20px; margin: 0px 4% 40px; border-radius: 10px; }
+  #hero-8-form { padding: 30px 20px; margin: 0px; border-radius: 30px; }
   #hero-8-form h4 { margin-bottom: 15px; }
   #hero-8-form p {margin-bottom: 16px; }
   #hero-8-form p.p-sm { font-size: 1rem; padding: 0 2%!important; }
@@ -5489,7 +5487,7 @@
   .more-questions-txt p { font-size: 1.125rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 0px; padding-bottom: 0px; }
   #newsletter-2 .container { max-width: 100%; }
   #newsletter-2 .newsletter-overlay { padding: 50px 8% 40px; margin: 0 -15px; border-radius: 0 0!important; }
   #newsletter-3, #newsletter-4 .newsletter-overlay { padding-top: 55px; padding-bottom: 60px; }
@@ -5993,7 +5991,7 @@
   .hero-8-txt .hero-logo { display: none; }
   .hero-8-txt .hero-digits { padding: 0; }
 
-  #hero-8-form { padding: 30px 18px; margin: 0px 2% 0; border-radius: 10px; }
+  #hero-8-form { padding: 30px 18px; margin: 0; border-radius: 30px; }
   #hero-8-form h4 { margin-bottom: 15px; }
   #hero-8-form p { margin-bottom: 16px; }
   #hero-8-form p.p-sm { font-size: 1rem; padding: 0!important; }
@@ -6661,7 +6659,7 @@
   .more-questions-txt p { font-size: 1.125rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 0px; padding-bottom: 0px; }
   #newsletter-2 .container { max-width: 100%; }
   #newsletter-2 .newsletter-overlay { padding: 50px 8% 40px; margin: 0 -15px; border-radius: 0 0!important; }
   #newsletter-3, #newsletter-4 .newsletter-overlay { padding-top: 55px; padding-bottom: 60px; }
@@ -7185,7 +7183,7 @@
   .hero-8-txt .hero-logo { display: none; }
   .hero-8-txt .hero-digits { padding: 0; }
 
-  #hero-8-form { padding: 26px 15px; margin: 0px 2% 0; border-radius: 10px; }
+  #hero-8-form { padding: 26px 15px; margin: 0px 2% 0; border-radius: 30px; }
   #hero-8-form h4 { margin-bottom: 15px; }
   #hero-8-form p {  margin-bottom: 20px; }
   #hero-8-form p.p-sm { font-size: 0.8rem; padding: 0!important; }
@@ -7891,7 +7889,7 @@
   .more-questions-txt p { font-size: 1.1rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 0px; padding-bottom: 0px; }
   #newsletter-2 .container { max-width: 100%; }
   #newsletter-2 .newsletter-overlay { padding: 50px 8% 40px; margin: 0 -15px; border-radius: 0 0!important; }
   #newsletter-3, #newsletter-4 .newsletter-overlay { padding-top: 55px; padding-bottom: 60px; }
@@ -8411,7 +8409,7 @@
   .hero-6-img { margin: 30px 1% 0; }
 
   /* HERO-7 */
-  #hero-7 { padding-top: 100px; padding-bottom: 50px; }
+  #hero-7 { padding-top: 50px; padding-bottom: 50px; }
   .hero-7-txt h2 { padding: 0 3%; }
   #hero-7 .quick-form { margin-left: 3%; margin-right: 3%; }
   .hero-7-img { margin-top: 30px; }
@@ -8422,7 +8420,7 @@
   .hero-8-txt .hero-logo { display: none; }
   .hero-8-txt .hero-digits { padding: 0; }
 
-  #hero-8-form { padding: 26px 12px; margin: 0px 2% 0; border-radius: 10px; }
+  #hero-8-form { padding: 26px 12px; margin: 0px 2% 0; border-radius: 30px; }
   #hero-8-form h4 { margin-bottom: 12px; }
   #hero-8-form p {margin-bottom: 15px; }
   #hero-8-form p.p-sm { font-size: 0.9375rem; padding: 0!important; }
@@ -9156,7 +9154,7 @@
   .more-questions-txt p { font-size: 1.1rem; }
 
   /* NEWSLETTER */
-  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 50px; padding-bottom: 40px; }
+  #newsletter-1 .newsletter-overlay, #newsletter-5 .newsletter-overlay { padding-top: 0px; padding-bottom: 0px; }
   #newsletter-2 .container { max-width: 100%; }
   #newsletter-2 .newsletter-overlay { padding: 50px 8% 40px; margin: 0 -15px; border-radius: 0 0!important; }
   #newsletter-3, #newsletter-4 .newsletter-overlay { padding-top: 50px; padding-bottom: 50px; }
