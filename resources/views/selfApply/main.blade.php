@@ -33,7 +33,7 @@
         background-color: #F6F9FF !important;
         border: 1px solid #E1E8EE !important;
         line-height: 1.3;
-        border-radius: 16px !important;
+        border-radius: 12px !important;
         width: 58px;
         height: 58px;
         justify-content: center;
@@ -60,7 +60,7 @@
 </style>
 @endpush
 @section('content')
-<section id="hero-201" class="hero-section-wrap bg--blue-500 bg--scroll position-relative">
+<section id="hero-201" class="hero-section-wrap bg--blue-500 bg--scroll position-relative py-60">
     <div class="container">
         <div class="row d-flex align-items-start">
             <div class="col-12 col-md-12 col-lg-6 mb-lg-0 mb-3 order-lg-1 order-2">
@@ -203,7 +203,7 @@
         </div>
     </div>
 </section>
-<section id="features-2" class="py-80 features-section division bg--blue-400">
+<section id="features-2" class="py-60 features-section division bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -306,7 +306,7 @@
     </div>
 </section>
 
-<section id="features-3" class="pt-0 pb-80 features-section division bg--blue-400">
+<section id="features-3" class="py-60 features-section division bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -388,7 +388,7 @@
     </div>
 </section>
 
-<section class="ks-loan-steps pt-0 pb-80 bg--blue-400">
+<section class="ks-loan-steps py-60 bg--blue-400">
     <div class="ks-steps-container">
 
          <div class="row justify-content-center">
@@ -483,7 +483,7 @@
     </div>
 </section>
 
-<section id="features-2" class="pt-0 pb-80 features-section division bg--blue-400">
+<section id="features-2" class="py-60 features-section division bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -583,7 +583,7 @@
     </div>
 </section>
 
-<section class="ks-comparison-section bg--blue-400">
+<section class="ks-comparison-section bg--blue-400 py-60">
     <div class="ks-comparison-container">
         <div class="container">
     <div class="row justify-content-center">
@@ -650,7 +650,7 @@
     </div>
 </section>
 
-<section id="faqs-3" class="py-80 faqs-section bg--blue-400">
+<section id="faqs-3" class="py-60 faqs-section bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -738,7 +738,7 @@
 </section>
 
 
-<section id="newsletter-1" class="newsletter-section pt-0 pb-80 bg--blue-400">
+<section id="newsletter-1" class="newsletter-section pt-0 pb-80 bg--blue-400 py-60">
     <div class="newsletter-overlay">
         <div class="container">
             <div class="newsletter-wrap bg--blue-500 r-32">

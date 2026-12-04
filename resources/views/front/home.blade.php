@@ -29,7 +29,7 @@
 
 
                         </a>
-                        <a href="#" class="btn btn-white btn-sm">Calculate EMI</a>
+                        <a href="#features-21" class="btn btn-white btn-sm">Calculate EMI</a>
                     </div>
 
                     <div class="statistic-5-wrapper mt-5">
@@ -202,7 +202,7 @@
 </section>
 
 
-<section id="features-2" class="pt-0 pb-80 features-section division bg--blue-400">
+<section id="features-2" class="py-80 features-section division bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -288,7 +288,7 @@
 </section>
 
 <!-- Products Intro section starts -->
-<section id="products" class="pt-80  pb-0 features-section division bg--blue-500">
+<section id="products" class="py-80 features-section division bg--blue-500">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -438,7 +438,7 @@
                             </div>
                         </div>
 
-                        <h3 class="s-28 mb-5 w-800 color--blue-400">What Makes <span>KreditSuvidha</span> <br> Emerge as the <br>Best?</h3>
+                        <h3 class="s-28 mb-5 w-800 color--blue-400">What Makes <span>Kredit Suvidha</span> Emerge as the Best?</h3>
                         <p class="s-14 color--grey mt-0">At KreditSuvidha, we are defined by our commitment to:</p>
                     </div>
                     <div class="ik-mission-list">
@@ -552,7 +552,7 @@
 </section>
 <!-- Quick and swift steps section end -->
 <!-- eligibility calculator starts -->
-<section id="features-21" class="pt-0 pb-80 features-section division bg--blue-400">
+<section id="features-21" class="py-80 features-section division bg--blue-400 ">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -818,7 +818,7 @@
 
 
 
-<section id="features-2" class="pt-0 pb-80 features-section division bg--blue-400">
+<section id="features-2" class="py-80 features-section division bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -938,7 +938,7 @@
 </section>
 
 <!-- Testimonioals section starts -->
-<section id="reviews-1" class="pt-0 pb-80 reviews-section bg--blue-400">
+<section id="reviews-1" class="py-80 reviews-section bg--blue-400">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-10">
@@ -988,7 +988,7 @@
 
 <!-- Contact Start -->
 
-<section id="faqs-3" class="pt-0 pb-80 faqs-section bg--blue-400">
+<section id="faqs-3" class="py-80 faqs-section bg--blue-400">
     <div class="container">
         <div class="faqs-3-questions">
             <div class="row justify-content-center">
@@ -1231,8 +1231,8 @@
                                         <div class="form-group form-floating">
                                             <label for="form_message"
                                                 class="position-static p-0 w-500 color--black s-14">Message *</label>
-                                            <textarea id="form_message" name="desc" class="mb-0 pt-3 r-12 form-control message" placeholder=""
-                                                style="height: 150px"></textarea>
+                                            <textarea id="form_message" name="desc"
+                                                class="mb-0 pt-3 r-12 form-control message h-100" placeholder="" rows="5" cols="50" ></textarea>
                                         </div>
                                         @component('components.ajax-error', ['field' => 'desc'])
                                         @endcomponent

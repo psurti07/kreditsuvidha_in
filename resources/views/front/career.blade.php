@@ -14,8 +14,8 @@
                 <div class="col-md-6 col-lg-6 mb-lg-0 mb-3 mt-md-0 mt-3">
 
                     <div class="me-md-4 me-0">
-                        <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap">
-                            <div class="cbox-1-ico rounded-pill d-flex color--blue-500 s-10 bg-transparent">
+                        <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap rounded-pill">
+                            <div class="cbox-1-ico rounded-pill d-flex color--blue-500 s-10 bg-transparent p-2 ">
                                 <i class="fas fa-shield-alt me-3 fa-xs color--blue-500 lh-lg"></i><span>Legal
                             </div>
                         </div>
@@ -69,10 +69,11 @@
             <div class="col-md-10 col-lg-9">
                 <div class="section-title mb-40">
                     @if($data->isNotEmpty())
-                    <h2 class="s-28 mb-5">Current Job Vacancies</h2>
-                    <p class="color--blue-500  mt-0">See where you fit in.</p>
+                    <h2 class="s-28 mb-5 w-800">Current Job Vacancies</h2>
+                    <p class="s-16 color--grey mt-0">See where you fit in.</p>
+               
                     @else
-                    <h2 class="">Sorry!!</h2>
+                    <h2 class="s-28 mb-5 w-800">Sorry!!</h2>
                     <p class="color--grey">We currently do not have any vacancies.</p>
                     <p class="color--grey">Kindly send your updated CV to: info@kreditsuvidha.in. We will contact you if your profile matches any of our future requirements</p>
                     @endif
@@ -103,7 +104,7 @@
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-9">
                 <div class="section-title mb-40">
-                    <h2 class="s-28 mb-5">Plenty of Perks!</h2>
+                    <h2 class="s-28 mb-5 w-800">Plenty of Perks!</h2>
                     <p class="s-16 color--grey mt-0">Become a part of a workforce that’s creating milestones. Every day!</p>
                 </div>
             </div>

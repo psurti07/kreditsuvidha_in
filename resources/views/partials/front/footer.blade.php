@@ -99,7 +99,7 @@
                     </p>
                     <h6 class="s-14 w-700 mt-15 kbz-h6" style="margin-bottom:5px!important;">Address</h6>
                     <p class="footer-mail-link ico-25">
-                        <p>{{ env('COMPANY_ADDRESS') }}</p>
+                        {{ env('COMPANY_ADDRESS') }}
                     </p>
                 </div>
             </div>

@@ -20,7 +20,7 @@
                 <div class="col-md-6 col-lg-6 mb-lg-0 mb-3 mt-md-0 mt-3">
 
                     <div class="me-md-4 me-0">
-                     <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap">
+                     <div class="cbox-1 ico-10 mb-3 bg--blue-300 d-inline-block title-top-wrap p-2 rounded-pill">
                             <div class="cbox-1-ico rounded-pill d-flex color--blue-500 s-10">
                                 <i class="fas fa-shield-alt me-3 fa-xs color--blue-500 lh-lg"></i><span>Legal
                             </div>
